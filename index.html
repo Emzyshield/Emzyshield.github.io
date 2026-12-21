@@ -49,6 +49,19 @@ h2{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:12px 0 18px}
 footer{padding:28px 0;border-top:1px solid #ffffff18;color:var(--muted);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr;padding:65px 0}.hero-art{min-height:260px}.cards,.movie-grid{grid-template-columns:1fr}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0c0f19;padding:20px;flex-direction:column}.links.open{display:flex}.menu{display:block}}
+
+.featured-story{padding:78px 0;background:linear-gradient(135deg,#080a12,#151c35 55%,#090a12);border-block:1px solid #d9a62e66}
+.story-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:42px;align-items:center}
+.story-art{position:relative;border:1px solid #d9a62e;border-radius:18px;overflow:hidden;box-shadow:0 22px 55px #0008}
+.story-art svg{display:block;width:100%;height:auto}
+.story-art-caption{position:absolute;bottom:14px;left:16px;color:#ffe08a;font-size:11px;letter-spacing:3px;font-weight:900}
+.story-copy h2{font-size:clamp(32px,4vw,48px);line-height:1.08;margin:14px 0;color:#fff}
+.story-copy p{color:#c5c7d0;line-height:1.75}
+.story-copy .intro{font-size:19px;color:#ffe08a}
+.story-facts{display:grid;gap:10px;margin:22px 0;color:#d6d8e0;font-size:14px}
+.story-facts b{display:inline-block;color:#f2bd36;min-width:82px;font-size:11px;letter-spacing:1px}
+@media(max-width:760px){.story-layout{grid-template-columns:1fr}.featured-story{padding:52px 0}}
+
 </style>
 </head>
 <body>
@@ -82,6 +95,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 <div class="movie"><div><small>CHARACTER WORLDS</small><h3>Meet the Characters</h3><span>New personalities, new adventures</span></div></div>
 <div class="movie"><div><small>COMING SOON</small><h3>New Adventures</h3><span>More stories are on the way</span></div></div>
 </div></div></section>
+
+<section class="featured-story" id="featured-story">
+  <div class="wrap story-layout">
+    <div class="story-art" role="img" aria-label="Illustrated yellow Lagos danfo bus driving through a magical glowing city at night">
+      <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="storySky" x2="0" y2="1"><stop stop-color="#101b43"/><stop offset="1" stop-color="#39204b"/></linearGradient><linearGradient id="busGold" x2="0" y2="1"><stop stop-color="#ffe16b"/><stop offset="1" stop-color="#e89b18"/></linearGradient></defs>
+        <rect width="520" height="340" rx="16" fill="url(#storySky)"/>
+        <circle cx="420" cy="65" r="32" fill="#ffe7a1" opacity=".85"/>
+        <g fill="#1a2852"><path d="M0 220V110h55v110M65 220V70h65v150M145 220V125h52v95M365 220V95h55v125M435 220V55h65v165"/></g>
+        <g fill="#ffd36a" opacity=".8"><path d="M18 130h12v18H18m68-40h12v18H86m55 35h12v18h-12m235-55h12v18h-12m72-60h12v18h-12"/></g>
+        <path d="M0 250Q130 220 260 250T520 245V340H0Z" fill="#101525"/>
+        <path d="M70 190h355q18 0 18 18v75H52v-73q0-20 18-20" fill="url(#busGold)" stroke="#fff0ae" stroke-width="4"/>
+        <path d="M95 205h90v52H95zm108 0h90v52h-90zm108 0h90v52h-90z" fill="#19284d" stroke="#fff0ae" stroke-width="4"/>
+        <path d="M54 270h389v20H54z" fill="#e45c24"/><circle cx="125" cy="287" r="24" fill="#090d19" stroke="#b9c0d2" stroke-width="6"/><circle cx="365" cy="287" r="24" fill="#090d19" stroke="#b9c0d2" stroke-width="6"/>
+        <text x="260" y="184" fill="#ffe08a" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="3">DANFO 99</text>
+        <path d="M22 310q40-22 80 0m320 0q40-22 80 0" fill="none" stroke="#f2bd36" stroke-width="4" opacity=".7"/>
+      </svg>
+      <span class="story-art-caption">A LAGOS ADVENTURE</span>
+    </div>
+    <div class="story-copy">
+      <div class="section-tag">FEATURED ORIGINAL STORY · IN DEVELOPMENT</div>
+      <h2>The Mystery of the Golden Danfo</h2>
+      <p class="intro">One strange bus. Three young friends. A journey beyond the streets they know.</p>
+      <p>When curious Tobi steps into a mysterious yellow danfo, he and his friends discover that every stop leads to a hidden world inspired by the magic, energy and imagination of Lagos. To find their way home, they must solve the secret behind the driver's golden map.</p>
+      <div class="story-facts"><span><b>GENRE</b> Fantasy · Mystery · Adventure</span><span><b>SETTING</b> A magical version of Lagos</span><span><b>STYLE</b> 3D animated family adventure</span></div>
+      <a class="btn primary" href="#contact">CREATE WITH US</a>
+    </div>
+  </div>
+</section>
+
 <section id="services"><div class="wrap"><div class="section-tag">WHAT WE CREATE</div><h2>Our creative services</h2>
 <div class="cards">
 <article class="card"><div class="service-art" aria-label="Animation concept art"><svg viewBox="0 0 320 170" role="img"><rect width="320" height="170" rx="12" fill="#172448"/><path d="M25 135 95 45l55 80 55-65 90 75" fill="none" stroke="#f2bd36" stroke-width="6"/><circle cx="255" cy="38" r="17" fill="#f2bd36"/><path d="M65 150h190" stroke="#ffe08a" stroke-width="5" stroke-linecap="round"/></svg></div><div class="symbol">✦</div><h3>Animation Concepts</h3><p>Visual concepts and scene ideas for original animated projects.</p></article>
