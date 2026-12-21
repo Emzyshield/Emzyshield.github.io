@@ -1,94 +1,111 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a0f">
-  <meta name="description" content="Emzy Shield is an independent AI animation studio crafting cinematic motion, vivid visual worlds, and original stories.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Emzy Shield — AI Animation Studio">
-  <meta property="og:description" content="Human imagination. New dimensions. AI-powered animation and visual storytelling.">
-  <meta property="og:url" content="https://emzyshieldstudios.com/">
-  <link rel="canonical" href="https://emzyshieldstudios.com/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <title>Emzy Shield — AI Animation Studio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EmzyShield AI Animation creates imaginative animated stories, memorable characters, and cinematic worlds.">
+<meta name="theme-color" content="#080a12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EmzyShield AI Animation">
+<meta property="og:description" content="Original animated stories, characters, and cinematic worlds from EmzyShield AI Animation.">
+<meta property="og:url" content="https://emzyshieldstudios.com/">
+<link rel="canonical" href="https://emzyshieldstudios.com/">
+<title>EmzyShield AI Animation — Stories that come alive</title>
+<style>
+:root{--bg:#080a12;--panel:#111522;--gold:#e8b85c;--white:#f7f5ef;--muted:#a9adbb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#080a12ed;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff14;z-index:5}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:1.5px}.brand span{color:var(--gold)}
+.links{display:flex;gap:24px;color:#d4d5dc;font-size:14px}.links a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid #ffffff40;color:white;padding:8px 12px;border-radius:8px}
+.hero{min-height:650px;display:grid;align-items:center;background:radial-gradient(ellipse at 75% 35%,#6c4a1e55,transparent 36%),linear-gradient(115deg,#080a12 35%,#151522 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;padding:90px 0}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(44px,7vw,82px);line-height:1.02;margin:18px 0;letter-spacing:-2px}
+h1 em{font-style:normal;color:var(--gold)}.lead{max-width:580px;color:#c2c4ce;font-size:18px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 22px;border-radius:7px;font-weight:bold;font-size:14px}
+.primary{background:var(--gold);color:#17120a}.secondary{border:1px solid #ffffff55}
+.hero-art{min-height:390px;border:1px solid #e8b85c55;border-radius:24px;background:linear-gradient(145deg,#29243a,#111522 55%,#4b321c);display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;box-shadow:0 25px 80px #0009}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #e8b85c55;border-radius:50%;width:290px;height:290px}
+.hero-art:after{width:390px;height:390px}
+.art-mark{z-index:1}.art-mark strong{display:block;font-size:52px;letter-spacing:5px;color:var(--gold)}.art-mark small{letter-spacing:4px}
+section{padding:86px 0}.section-tag{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:12px 0 18px}
+.intro{max-width:650px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.card{background:var(--panel);border:1px solid #ffffff14;border-radius:14px;padding:25px}
+.card .symbol{font-size:28px;color:var(--gold)}.card h3{margin:12px 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
+.showcase{background:#0d101a}.movie{min-height:220px;border-radius:14px;padding:25px;display:flex;align-items:end;background:linear-gradient(0deg,#05060ddd,transparent 75%),linear-gradient(135deg,#342744,#171e35 50%,#76502b);border:1px solid #ffffff20}
+.movie:nth-child(2){background:linear-gradient(0deg,#05060ddd,transparent 75%),linear-gradient(135deg,#1b4250,#172238 55%,#73543a)}
+.movie:nth-child(3){background:linear-gradient(0deg,#05060ddd,transparent 75%),linear-gradient(135deg,#472d35,#201c35 55%,#9a713a)}
+.movie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.movie small{color:var(--gold);letter-spacing:2px}.movie h3{margin:4px 0}
+.cta{background:linear-gradient(110deg,#241b14,#111522);border:1px solid #e8b85c55;border-radius:18px;padding:42px;text-align:center}
+footer{padding:28px 0;border-top:1px solid #ffffff18;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr;padding:65px 0}.hero-art{min-height:260px}.cards,.movie-grid{grid-template-columns:1fr}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0c0f19;padding:20px;flex-direction:column}.links.open{display:flex}.menu{display:block}}
+</style>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Emzy Shield home">
-      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-      <span>EMZY<span class="brand-light">SHIELD</span></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
-    <nav id="main-nav" class="nav-links" aria-label="Main navigation">
-      <a href="#studio">Studio</a><a href="#services">What we do</a><a href="#work">Experiments</a>
-      <a class="nav-contact" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT AI ANIMATION STUDIO</p>
-        <h1>Stories that<br>feel <span class="accent-text">impossible.</span></h1>
-        <p class="hero-intro">We turn bold ideas into cinematic animation, striking visuals, and worlds worth getting lost in.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#work">Explore the studio <span aria-hidden="true">↓</span></a><a class="text-link" href="#studio">Meet Emzy Shield <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-footnote"><span class="tiny-line"></span> HUMAN DIRECTION. AI-POWERED POSSIBILITY.</div>
-      </div>
-      <div class="hero-art" aria-label="Abstract animated artwork with a glowing ring" role="img">
-        <div class="art-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="orb-core"><div class="orb-glow"></div><div class="orb-surface"></div><span class="orb-spark"></span></div>
-        <div class="art-cross cross-a">+</div><div class="art-cross cross-b">+</div>
-        <div class="art-label label-top">FIG. 01 <span>— DREAM ENGINE</span></div>
-        <div class="art-label label-bottom"><span class="label-bar"></span> IMAGINATION / IN MOTION</div>
-        <div class="art-index">01<br><span>04</span></div>
-      </div>
-      <a class="scroll-cue" href="#studio" aria-label="Scroll to studio"><span></span> SCROLL TO EXPLORE</a>
-    </section>
-
-    <section class="manifesto section-wrap" id="studio">
-      <div class="section-kicker"><span>01 / THE STUDIO</span><span class="kicker-rule"></span><span>OUR POINT OF VIEW</span></div>
-      <div class="manifesto-grid">
-        <h2>New tools.<br><span class="muted">Old-school</span><br>storytelling.</h2>
-        <div class="manifesto-copy"><p class="large-copy">Emzy Shield is an independent creative studio exploring what happens when human imagination meets AI-assisted animation.</p><p>We build visual worlds with intention: from the first rough idea to the final frame. Technology opens the door; taste, craft, and a good story decide where we go.</p><a class="under-link" href="#contact">Have an idea? Let’s talk <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="services section-wrap" id="services">
-      <div class="section-kicker"><span>02 / CAPABILITIES</span><span class="kicker-rule"></span><span>FROM SPARK TO SCREEN</span></div>
-      <div class="services-heading"><h2>Make the unreal<br><span class="muted">unforgettable.</span></h2><p>Flexible creative support for ideas at every stage — made with care, curiosity, and a little bit of magic.</p></div>
-      <div class="service-list">
-        <article class="service-row"><span class="service-num">01</span><div><h3>AI Animation</h3><p>Short-form motion, cinematic sequences, and visual concepts shaped around your story.</p></div><span class="service-icon" aria-hidden="true">↗</span></article>
-        <article class="service-row"><span class="service-num">02</span><div><h3>Worldbuilding</h3><p>Distinctive settings, characters, and art direction that make a world feel lived in.</p></div><span class="service-icon" aria-hidden="true">✳</span></article>
-        <article class="service-row"><span class="service-num">03</span><div><h3>Creative Development</h3><p>From moodboards and story treatments to visual prototypes that bring a pitch to life.</p></div><span class="service-icon" aria-hidden="true">⌁</span></article>
-      </div>
-    </section>
-
-    <section class="work section-wrap" id="work">
-      <div class="section-kicker"><span>03 / VISUAL EXPERIMENTS</span><span class="kicker-rule"></span><span>IDEAS IN PROGRESS</span></div>
-      <div class="work-heading"><h2>A glimpse into<br><span class="muted">other worlds.</span></h2><p>Original visual studies exploring atmosphere, movement, and machine-assisted image-making.</p></div>
-      <div class="work-grid">
-        <article class="work-card work-card-large"><div class="work-image image-aurora"><div class="aurora-sun"></div><div class="aurora-ridge ridge-one"></div><div class="aurora-ridge ridge-two"></div><span class="image-coordinate">N° 001 / ATMOSPHERE</span></div><div class="work-caption"><div><span class="card-label">VISUAL STUDY 01</span><h3>After the blue hour</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div></article>
-        <article class="work-card"><div class="work-image image-orbit"><div class="orbit-planet"></div><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><span class="image-coordinate">N° 002 / MOTION</span></div><div class="work-caption"><div><span class="card-label">VISUAL STUDY 02</span><h3>Quiet orbit</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div></article>
-        <article class="work-card"><div class="work-image image-bloom"><div class="bloom-shape"></div><div class="bloom-shape bloom-inner"></div><span class="image-coordinate">N° 003 / FORM</span></div><div class="work-caption"><div><span class="card-label">VISUAL STUDY 03</span><h3>Soft machine</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div></article>
-      </div>
-      <p class="work-note"><span class="status-dot"></span> These are original studio experiments, not commissioned client work.</p>
-    </section>
-
-    <section class="contact section-wrap" id="contact">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="section-kicker"><span>04 / YOUR TURN</span><span class="kicker-rule"></span><span>LET’S MAKE SOMETHING</span></div>
-      <div class="contact-content"><p class="eyebrow">GOT A GOOD IDEA?</p><h2>Let’s make<br><span class="accent-text">it real.</span></h2><p>Tell us what you’re imagining. We’re always up for a thoughtful collaboration or a new creative challenge.</p><a class="button button-primary" href="https://github.com/Emzyshield" target="_blank" rel="noreferrer">Connect with Emzy Shield <span aria-hidden="true">↗</span></a></div>
-      <div class="contact-stamp" aria-hidden="true"><span>IDEAS<br>IN MOTION</span><span class="stamp-star">✳</span><span>EMZY SHIELD · EST. NOW</span></div>
-    </section>
-  </main>
-
-  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>EMZY<span class="brand-light">SHIELD</span></span></a><span class="footer-note">INDEPENDENT BY NATURE. IMAGINATIVE BY DESIGN.</span><a class="back-top" href="#home">BACK TO TOP ↑</a><span class="copyright">© <span id="year">2026</span> EMZY SHIELD</span></footer>
-  <script src="/script.js" defer></script>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">EMZY<span>SHIELD</span></a>
+<div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#animations">Animations</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">WELCOME TO OUR CREATIVE WORLD</div>
+<h1>Stories that<br><em>come alive.</em></h1>
+<p class="lead">We create imaginative animated stories, memorable characters and cinematic worlds that entertain, inspire and bring ideas to life.</p>
+<div class="actions"><a class="btn primary" href="#animations">Explore our work</a><a class="btn secondary" href="#contact">Contact the studio</a></div>
+</div>
+<div class="hero-art" role="img" aria-label="Emzy Shield AI Animation studio artwork"><div class="art-mark"><strong>ES</strong><small>AI ANIMATION STUDIO</small></div></div>
+</div></section>
+<section id="about"><div class="wrap">
+<div class="section-tag">WHO WE ARE</div><h2>Welcome to EmzyShield</h2>
+<p class="intro">EmzyShield AI Animation is a creative animation studio built around imagination and storytelling. Our goal is to develop original characters and entertaining animated experiences for audiences everywhere.</p>
+<div class="cards">
+<article class="card"><div class="symbol">✦</div><h3>Our Mission</h3><p>To turn creative ideas into engaging animated stories people can enjoy and remember.</p></article>
+<article class="card"><div class="symbol">◈</div><h3>Our Vision</h3><p>To grow into a recognised animation brand known for original stories and bold creativity.</p></article>
+<article class="card"><div class="symbol">✧</div><h3>Our Creativity</h3><p>We bring together storytelling, character design and animation to build new worlds.</p></article>
+</div></div></section>
+<section class="showcase" id="animations"><div class="wrap">
+<div class="section-tag">THE STUDIO SHOWCASE</div><h2>Stories in the making</h2>
+<p class="intro">A space for our upcoming animated projects. Replace these sample titles with your real films and trailers as they are ready.</p>
+<div class="movie-grid">
+<div class="movie"><div><small>UPCOMING PROJECT</small><h3>EmzyShield Originals</h3><span>Original animated stories</span></div></div>
+<div class="movie"><div><small>CHARACTER WORLDS</small><h3>Meet the Characters</h3><span>New personalities, new adventures</span></div></div>
+<div class="movie"><div><small>COMING SOON</small><h3>New Adventures</h3><span>More stories are on the way</span></div></div>
+</div></div></section>
+<section id="services"><div class="wrap"><div class="section-tag">WHAT WE CREATE</div><h2>Our creative services</h2>
+<div class="cards">
+<article class="card"><div class="symbol">▣</div><h3>3D Animation</h3><p>Animated scenes, visual storytelling and expressive characters.</p></article>
+<article class="card"><div class="symbol">✎</div><h3>Story Development</h3><p>Ideas, scripts and story concepts for original animated projects.</p></article>
+<article class="card"><div class="symbol">◎</div><h3>Character Creation</h3><p>Distinctive character concepts for stories and animation worlds.</p></article>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="cta">
+<div class="section-tag">LET'S CREATE SOMETHING</div><h2>Have a story idea?</h2>
+<p class="intro" style="margin:0 auto 22px">We would love to hear about your animation ideas and creative projects.</p>
+<a class="btn primary" href="https://github.com/Emzyshield" target="_blank" rel="noreferrer">Connect with the studio</a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> EmzyShield AI Animation. All rights reserved.</span><span>Creativity without limits.</span></div></footer>
+<script>
+const menuButton = document.querySelector('.menu');
+const links = document.getElementById('links');
+menuButton.addEventListener('click', () => {
+  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+  menuButton.setAttribute('aria-expanded', String(!isOpen));
+  links.classList.toggle('open', !isOpen);
+});
+document.querySelectorAll('.links a').forEach((link) => link.addEventListener('click', () => {
+  links.classList.remove('open');
+  menuButton.setAttribute('aria-expanded', 'false');
+}));
+document.getElementById('year').textContent = String(new Date().getFullYear());
+</script>
 </body>
 </html>
